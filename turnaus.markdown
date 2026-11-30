@@ -5,7 +5,7 @@ permalink: /turnaus/
 published: true
 ---
 
-Ilmoittautuneet / Registrees: (16/32) *päivitetty: 30.11. klo 23.17*  
+Ilmoittautuneet / Registrees: (17/32) *päivitetty: 1.12. klo 00.17*  
   
 | # | Nimi / Name  | EMA ID | Maa / Country |
 |---|-------|-----|------------|
@@ -25,6 +25,7 @@ Ilmoittautuneet / Registrees: (16/32) *päivitetty: 30.11. klo 23.17*
 |14|Henri	Mäkelä|14990104|🇫🇮 Suomi|
 |15|Jouni	Lehtinen|14990047|🇫🇮 Suomi|
 |16|Shaswato 	Sarker||🇫🇮 Suomi|
+|17|Miina	Viinikka|14990079|🇫🇮 Suomi|
 
   *in English below* 
   
