@@ -5,7 +5,7 @@ permalink: /turnaus/
 published: true
 ---
 
-Ilmoittautuneet / Registrees: (7/32) *päivitetty: 28.11. klo 02.25*  
+Ilmoittautuneet / Registrees: (16/32) *päivitetty: 30.11. klo 23.17*  
   
 | # | Nimi / Name  | EMA ID | Maa / Country |
 |---|-------|-----|------------|
@@ -16,6 +16,15 @@ Ilmoittautuneet / Registrees: (7/32) *päivitetty: 28.11. klo 02.25*
 |5|Joni Ilkka|14990120|🇫🇮 Suomi|
 |6|Kait Tomson||🇫🇮 Suomi|
 |7|Eero Pihkala|14990136|🇫🇮 Suomi|
+|8|Oskar Lappi|14990194|🇫🇮 Suomi|
+|9|Elle Fellman||🇫🇮 Suomi|
+|10|Drew Mäkisalo|14990156|🇫🇮 Suomi|
+|11|Kristiina	Kuusela|14990020|🇫🇮 Suomi|
+|12|Mimmi	Lehtonen|14990054|🇫🇮 Suomi|
+|13|Aleksanteri	Kupi|14990134|🇫🇮 Suomi|
+|14|Henri	Mäkelä|14990104|🇫🇮 Suomi|
+|15|Jouni	Lehtinen|14990047|🇫🇮 Suomi|
+|16|Shaswato 	Sarker||🇫🇮 Suomi|
 
   *in English below* 
   
