@@ -5,7 +5,7 @@ permalink: /turnaus/
 published: true
 ---
 
-Ilmoittautuneet / Registrees: (17/32) *päivitetty: 1.12. klo 00.17*  
+Ilmoittautuneet / Registrees: (19/32) *päivitetty: 2.12. klo 16.30*  
   
 | # | Nimi / Name  | EMA ID | Maa / Country |
 |---|-------|-----|------------|
@@ -26,6 +26,8 @@ Ilmoittautuneet / Registrees: (17/32) *päivitetty: 1.12. klo 00.17*
 |15|Jouni	Lehtinen|14990047|🇫🇮 Suomi|
 |16|Shaswato 	Sarker||🇫🇮 Suomi|
 |17|Miina	Viinikka|14990079|🇫🇮 Suomi|
+|18|Matias Tran|14990148|🇫🇮 Suomi|
+|19|Atte Raitolampi||🇫🇮 Suomi|
 
   *in English below* 
   
