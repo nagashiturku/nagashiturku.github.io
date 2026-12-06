@@ -5,7 +5,7 @@ permalink: /turnaus/
 published: true
 ---
 
-Ilmoittautuneet / Registrees: (19/32) *päivitetty: 2.12. klo 16.30*  
+Ilmoittautuneet / Registrees: (24/32) *päivitetty: 6.12. klo 22.11*  
   
 | # | Nimi / Name  | EMA ID | Maa / Country |
 |---|-------|-----|------------|
@@ -28,6 +28,11 @@ Ilmoittautuneet / Registrees: (19/32) *päivitetty: 2.12. klo 16.30*
 |17|Miina	Viinikka|14990079|🇫🇮 Suomi|
 |18|Matias Tran|14990148|🇫🇮 Suomi|
 |19|Atte Raitolampi||🇫🇮 Suomi|
+|20|Luca Mäkilä||🇫🇮 Suomi|
+|21|Lassi Lähteenmäki|14990135|🇫🇮 Suomi|
+|22|Aleksi Fagerroth|14990133|🇫🇮 Suomi|
+|23|Liu Pitkänen||🇫🇮 Suomi|
+|24|Antti Taivalsaari|14990122|🇫🇮 Suomi|
 
   *in English below* 
   
