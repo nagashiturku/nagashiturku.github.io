@@ -5,7 +5,7 @@ permalink: /turnaus/
 published: true
 ---
 
-Ilmoittautuneet / Registrees: (25/32) *päivitetty: 9.12. klo 14.50*  
+Ilmoittautuneet / Registrees: (27/32) *päivitetty: 9.12. klo 23.00*  
   
 | # | Nimi / Name  | EMA ID | Maa / Country |
 |---|-------|-----|------------|
@@ -34,6 +34,8 @@ Ilmoittautuneet / Registrees: (25/32) *päivitetty: 9.12. klo 14.50*
 |23|Liu Pitkänen||🇫🇮 Suomi|
 |24|Antti Taivalsaari|14990122|🇫🇮 Suomi|
 |25|Arttu Pesola||🇫🇮 Suomi|
+|26|Arsi Rasila||🇫🇮 Suomi|
+|27|Robin Nyman||🇫🇮 Suomi|
 
   *in English below* 
   
