@@ -5,7 +5,7 @@ permalink: /turnaus/
 published: true
 ---
 
-Ilmoittautuneet / Registrees: (24/32) *päivitetty: 6.12. klo 22.11*  
+Ilmoittautuneet / Registrees: (25/32) *päivitetty: 9.12. klo 14.50*  
   
 | # | Nimi / Name  | EMA ID | Maa / Country |
 |---|-------|-----|------------|
@@ -33,6 +33,7 @@ Ilmoittautuneet / Registrees: (24/32) *päivitetty: 6.12. klo 22.11*
 |22|Aleksi Fagerroth|14990133|🇫🇮 Suomi|
 |23|Liu Pitkänen||🇫🇮 Suomi|
 |24|Antti Taivalsaari|14990122|🇫🇮 Suomi|
+|25|Arttu Pesola||🇫🇮 Suomi|
 
   *in English below* 
   
