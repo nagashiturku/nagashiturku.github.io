@@ -5,7 +5,7 @@ permalink: /turnaus/
 published: true
 ---
 
-Ilmoittautuneet / Registrees: (27/32) *päivitetty: 9.12. klo 23.00*  
+Ilmoittautuneet / Registrees: (30/32) *päivitetty: 12.12. klo 22.40*  
   
 | # | Nimi / Name  | EMA ID | Maa / Country |
 |---|-------|-----|------------|
@@ -36,6 +36,9 @@ Ilmoittautuneet / Registrees: (27/32) *päivitetty: 9.12. klo 23.00*
 |25|Arttu Pesola||🇫🇮 Suomi|
 |26|Arsi Rasila||🇫🇮 Suomi|
 |27|Robin Nyman||🇫🇮 Suomi|
+|28|Kukka Korsu||🇫🇮 Suomi|
+|29|Jesper Räisänen||🇫🇮 Suomi|
+|30|Marko Uotila||🇫🇮 Suomi|
 
   *in English below* 
   
