@@ -38,7 +38,7 @@ Ilmoittautuneet / Registrees: (30/32) *päivitetty: 12.12. klo 22.40*
 |27|Robin Nyman||🇫🇮 Suomi|
 |28|Kukka Korsu||🇫🇮 Suomi|
 |29|Jesper Räisänen||🇫🇮 Suomi|
-|30|Marko Uotila||🇫🇮 Suomi|
+|30|Marko Uotila|14990150|🇫🇮 Suomi|
 
   *in English below* 
   
