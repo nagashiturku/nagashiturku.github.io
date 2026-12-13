@@ -5,7 +5,7 @@ permalink: /turnaus/
 published: true
 ---
 
-Ilmoittautuneet / Registrees: (30/32) *päivitetty: 12.12. klo 22.40*  
+Ilmoittautuneet / Registrees: (32/32) *päivitetty: 14.12. klo 0.49*  
   
 | # | Nimi / Name  | EMA ID | Maa / Country |
 |---|-------|-----|------------|
@@ -39,6 +39,15 @@ Ilmoittautuneet / Registrees: (30/32) *päivitetty: 12.12. klo 22.40*
 |28|Kukka Korsu||🇫🇮 Suomi|
 |29|Jesper Räisänen||🇫🇮 Suomi|
 |30|Marko Uotila|14990150|🇫🇮 Suomi|
+|31|Anne-Mari Haapsamo|14990043|🇫🇮 Suomi|
+|32|Rurik Haapsamo|14990168|🇫🇮 Suomi|
+  
+Varasijoilla / Reserve:
+| # | Nimi / Name  | EMA ID | Maa / Country |
+|---|-------|-----|------------|
+|1|Utu Kalliokoski|14990155|🇫🇮 Suomi|
+|2|Milla Sandström|14990178|🇫🇮 Suomi|
+
 
   *in English below* 
   
