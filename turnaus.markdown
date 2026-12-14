@@ -5,7 +5,7 @@ permalink: /turnaus/
 published: true
 ---
 
-Ilmoittautuneet / Registrees: (32/32) *päivitetty: 14.12. klo 0.49*  
+Ilmoittautuneet / Registrees: (32/32) *päivitetty: 14.12. klo 10.24*  
   
 | # | Nimi / Name  | EMA ID | Maa / Country |
 |---|-------|-----|------------|
@@ -47,7 +47,8 @@ Varasijoilla / Reserve:
 |---|-------|-----|------------|
 |1|Utu Kalliokoski|14990155|🇫🇮 Suomi|
 |2|Milla Sandström|14990178|🇫🇮 Suomi|
-
+|3|Jesse Vuontisjärvi|14990175|🇫🇮 Suomi|
+|4|Klaudia Lensu|14990024|🇫🇮 Suomi|
 
   *in English below* 
   
